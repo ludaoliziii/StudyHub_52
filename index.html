@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHub_52 - 个人学习管理系统</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>StudyHub_52</h1>
+        <p>个人学习管理系统</p>
+    </header>
+
+    <main>
+        <section id="task-manager">
+            <h2>任务管理</h2>
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="输入新的学习任务...">
+                <button onclick="addTask()">添加任务</button>
+            </div>
+            <ul id="taskList"></ul>
+        </section>
+
+        <section id="progress-tracker">
+            <h2>学习进度</h2>
+            <div class="progress-bar">
+                <div id="progressFill" class="progress-fill">0%</div>
+            </div>
+            <p>已完成: <span id="completedCount">0</span> / <span id="totalCount">0</span> 个任务</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 StudyHub_52 - MIT License</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
